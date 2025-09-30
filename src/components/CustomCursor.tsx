@@ -2,7 +2,7 @@ import React, { useEffect, useState } from "react";
 import { useCursor } from "../contexts/CursorContext";
 
 const CustomCursor: React.FC = () => {
-  const { cursorPosition, isHovering } = useCursor();
+  const { cursorPosition } = useCursor();
   const [isVisible, setIsVisible] = useState(true);
   const [isHoveringInteractive, setIsHoveringInteractive] = useState(false);
 
@@ -47,8 +47,6 @@ const CustomCursor: React.FC = () => {
       document.removeEventListener("mouseout", handleMouseOut);
     };
   }, []);
-
-  const isHoveringAny = isHovering || isHoveringInteractive;
 
   // Debug logging
   console.log("Cursor position:", cursorPosition, "Visible:", isVisible);

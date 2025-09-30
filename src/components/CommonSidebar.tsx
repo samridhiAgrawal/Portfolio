@@ -66,7 +66,7 @@ const CommonSidebar: React.FC<CommonSidebarProps> = ({
               target={social.name === "Email" ? "_self" : "_blank"}
               rel={social.name === "Email" ? "" : "noopener noreferrer"}
               onClick={(e) => {
-                if (social.name === "Email") {
+                if (social.name === "Email" && social.email) {
                   e.preventDefault();
                   copyToClipboard(social.email, "Email copied to clipboard!");
                 }

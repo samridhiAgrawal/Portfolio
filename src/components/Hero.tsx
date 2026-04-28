@@ -94,6 +94,7 @@ const Hero: React.FC = () => {
                 />
               </div>
             </div>
+            
 
             <p className="text-base sm:text-lg text-black leading-relaxed max-w-2xl">
               Software Developer with 5+ years of experience building fast,
@@ -113,7 +114,7 @@ const Hero: React.FC = () => {
              */}
             {/* <button className="border-1 border-red-400 text-red-600 bg-transparent px-4 py-2 rounded-lg text-sm font-medium hover:bg-red-400 hover:text-white hover:border-red-400 duration-300">
               Contact Me
-            </button> */}
+            </button> */}https://ca.slack-edge.com/T03AMQ094MU-U04BKFM4KST-9661eecdfc41-192
           </motion.div>
 
           {/* Right Side - Large Purple Sphere */}

@@ -1,0 +1,63 @@
+.contactUsMain {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  padding: 16px 64px;
+  justify-content: center;
+  column-gap: 1.5rem;
+  row-gap: 1.5rem;
+}
+@media only screen and (max-width: 1000px) {
+  .contactUsMain {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 2rem;
+    row-gap: 2rem;
+    padding: 16px 64px;
+  }
+}
+@media only screen and (max-width: 780px) {
+  .contactUsMain {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    column-gap: 2rem;
+    row-gap: 2rem;
+    padding: 16px 64px;
+  }
+}
+.contactSession {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  width: 50%;
+  padding: 32px;
+}
+.contactHeading {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #fff;
+}
+.contactdetailSession {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.innerDetails {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+}
+.formDiV {
+  min-width: 560px;
+  padding: 24px;
+}
+.formMainDiv {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+.formInnerSession {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  //background-color: red;
+}

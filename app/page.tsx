@@ -1,15 +1,69 @@
-import AboutSession from "../component/About";
+"use client";
+import Image from "next/image";
+import AboutSession from "@/component/About";
+import Header from "@/component/NavBar";
+import BasicDetailSession from "@/component/BasicExperience";
+import WorkSession from "@/component/Work";
+import ProjectSession from "@/component/ProjectDetails";
+import ContactUsSession from "@/component/ContactUs";
+import { useEffect, useState } from "react";
 
 export default function Home() {
+  const [portfolioData, setPortfolioData] = useState(null);
+
+  useEffect(() => {
+    const fetchData = async () => {
+      const res = await fetch("/data/portfolio.json");
+      const data = await res.json();
+      setPortfolioData(data);
+    };
+
+    fetchData();
+  }, []);
+
+  console.log("iurywipeouwerqwpoeiru", portfolioData);
   return (
-    <div className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]">
+    <div
+      //className="grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20 font-[family-name:var(--font-geist-sans)]"
+      //className={styles.main}
+      // style={{
+      //   margin: "16px",
+      // }}
+      id="root"
+    >
+      {/* <div className="app">
+        <div className="navbar-mb">
+          <div className="bars">
+            <i className="fa-solid fa-bars"></i>
+          </div>
+          <div className="img-mb">
+            <a>
+              <Image
+                src="/images/linkdin.png"
+                alt="LinkedIn"
+                width={30}
+                height={30}
+                priority
+              />
+            </a>
+            <a>
+              <Image
+                src="/images/image.png"
+                alt="Githud"
+                width={30}
+                height={30}
+                priority
+              />
+            </a>
+          </div>
+        </div>
+      </div> */}
       {/* <main className="flex flex-col gap-8 row-start-2 items-center sm:items-start">
         <Image
           className="dark:invert"
           src="https://nextjs.org/icons/next.svg"
           alt="Next.js logo"
-          width={180}
-          height={38}
+          
           priority
         />
         <ol className="list-inside list-decimal text-sm text-center sm:text-left font-[family-name:var(--font-geist-mono)]">
@@ -96,7 +150,18 @@ export default function Home() {
           Go to nextjs.org →
         </a>
       </footer> */}
-      <AboutSession />
+      <header>
+        <nav>
+          <Header />
+        </nav>
+      </header>
+      <main id="main">
+        <AboutSession data={portfolioData} />
+        <BasicDetailSession data={portfolioData} />
+        <WorkSession data={portfolioData} />
+        <ProjectSession data={portfolioData} />
+        <ContactUsSession data={portfolioData} />
+      </main>
     </div>
   );
 }

@@ -1,0 +1,70 @@
+.workSessionMain {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  padding: 64px;
+}
+.workSession {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 32px;
+}
+.workDetailSession {
+  display: flex;
+  flex-direction: row;
+  gap: 3rem;
+  //padding: 42px;
+}
+
+.contactHeading {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #fff;
+}
+.companydetails {
+  border-radius: 10px;
+  //background-color: #63687d;
+  box-shadow: 0px 4px 32px 0px #63687d78;
+  backdrop-filter: blur(62px) !important;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 400px;
+  max-width: 400px;
+  align-content: center;
+  padding: 16px;
+  text-align: center;
+}
+.companydetails a {
+  gap: 0.75rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.experienceDatenBanner {
+  position: absolute;
+  //right: 10px;
+  background-color: #fff;
+}
+.experienceDate {
+  color: #000;
+  background-color: #fff;
+  text-align: center;
+  font-size: 12px;
+  font-weight: 500;
+  position: absolute;
+  left: 0px;
+  top: 15px;
+  padding: 0.1rem;
+  padding-right: 0.5rem;
+  //border-top-right-radius: 8px;
+  //border-end-end-radius: 10px;
+  white-space: nowrap;
+}
+.companyName {
+  font-size: 24px;
+  font-weight: 500;
+  color: #fff;
+  padding-bottom: 8px;
+}

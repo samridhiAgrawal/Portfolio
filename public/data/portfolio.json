@@ -1,0 +1,70 @@
+{
+  "name": "Samridhi Agrawal",
+  "title": "Software Engineer Front-End",
+  "about": "Experienced Software Developer with 5+ years in web and app development, specializing in React.js, JavaScript, SQL, Tableau, and 3.5 years of Bubble.io expertise. Skilled in creating scalable, user-centric solutions for complex business needs.",
+  "contact": {
+    "email": "agrawalsamridhi442@gmail.com",
+    "phone": "+91-7803820377",
+    "location": "Bangalore, India",
+    "linkedin": "https://www.linkedin.com/in/samridhi-agrawal",
+    "github": "https://github.com/janedoe",
+    "portfolio": "https://janedoe.dev"
+  },
+  "skills": [
+    "HTML",
+    "CSS",
+    "JavaScript",
+    "React",
+    "Vue.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Sass",
+    "RESTful APIs",
+    "Git"
+  ],
+  "experience": [
+    {
+      "company": "Accacia.ai",
+      "role": "Senior Engineer Front-End",
+      "duration": "2022 - Present",
+      "skill": ["React.js", "TypeScript", "Bubble.io", "Git", "Wordpress"],
+      "CompanyUrl": "https://accacia.ai/"
+    },
+    {
+      "company": "TCS",
+      "role": "Software Engineer",
+      "duration": "2021 - 2022",
+      "skill": ["MySQL", "PostgreSql"],
+      "CompanyUrl": "https://www.tcs.com/"
+    },
+    {
+      "company": "Cyber Infrastructure(CIS)",
+      "role": "Junior Software Developer",
+      "duration": "2019 - 2021",
+      "skill": ["Bubble.io", "Webflow", "React Native", "Php"],
+      "CompanyUrl": "https://www.cisin.com/"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Accacia.ai",
+      "description": "Product helps the real estate sector calculate carbon emissions and develop strategies to decarbonize effectively.",
+      "imageUrl": "/images/accacia.png",
+      "technologies": [
+        "React.js",
+        "Bubble.io",
+        "Wordpress",
+        "TypeScript",
+        "Git"
+      ],
+      "url": "https://accacia.ai/"
+    },
+    {
+      "name": "Zafo.in",
+      "description": "B2B marketplace for productised marketing services",
+      "imageUrl": "/images/zafo.png",
+      "technologies": ["Bubble.io"],
+      "url": "https://zafo.in/"
+    }
+  ]
+}

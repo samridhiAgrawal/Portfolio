@@ -3,8 +3,22 @@
 @tailwind utilities;
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  /* --background: #ffffff;
+  --foreground: #171717; */
+  background-image: linear-gradient(
+    209deg,
+    rgba(24, 24, 24, 0.3) 28.2%,
+    rgba(83, 83, 83, 0.3) 114.24%
+  );
+}
+#main {
+  padding: 48px 0px;
+}
+
+@media only screen and (max-width: 768px) {
+  #main {
+    padding: 32px;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
@@ -13,15 +27,76 @@
     --foreground: #ededed;
   }
 }
+header {
+  align-items: center;
+  border-bottom: 1px solid #333;
+  box-shadow: 3px 3px 5px #333;
+  height: 100px;
+  justify-content: center;
+  width: 100%;
+  display: flex;
+}
+
+nav {
+  max-width: 1320px;
+}
+h2 {
+  display: block;
+  font-size: 1.5em;
+  margin-block-start: 0.83em;
+  margin-block-end: 0.83em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+}
 
 body {
   color: var(--foreground);
-  background: var(--background);
   font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  /* font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
+    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
+    sans-serif; */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: #000;
 }
 
 @layer utilities {
   .text-balance {
     text-wrap: balance;
   }
+}
+.navbar-mb {
+  display: none;
+}
+
+@media only screen and (max-width: 768px) {
+  .bars i {
+    color: #fff;
+    cursor: pointer;
+    font-size: 35px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  .navbar-mb {
+    align-items: center;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 20px;
+  }
+}
+
+@media only screen and (max-width: 768px) {
+  header {
+    display: none;
+  }
+}
+
+.img-mb {
+  display: flex;
+  flex-direction: row;
+  gap: 0.5rem;
 }

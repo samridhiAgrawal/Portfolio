@@ -1,0 +1,36 @@
+.basicExperienceSession {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  padding: 64px;
+  align-items: center;
+  gap: 2rem;
+}
+.aboutHeading {
+  font-size: 2.5rem;
+}
+.contactHeading {
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: #fff;
+}
+.selfDetailSession {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  max-width: 600px;
+  padding: 32px;
+}
+.selfHeading {
+  font-size: 1.5rem;
+  font-weight: 500;
+  color: #fff;
+}
+.selfDescription {
+  font-size: 1rem;
+  font-weight: 400;
+  color: #fff;
+}
+.skill {
+  width: 90%;
+}
